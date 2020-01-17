@@ -1,2 +1,2 @@
-### Verkefni 1
-## Spurningar
+## Verkefni 1
+# Spurningar
