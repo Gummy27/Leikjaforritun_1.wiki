@@ -1,7 +1,8 @@
 # Verkefni 1
 
 ### Spurningar: 
-1. **Leikjavél** er forrit sem er sérhannað til að búa til leiki. Þessi forrit gera lífið léttara fyrir forritara þar sem þau hafa yfirleitt innbyggðan physics calculator, graphics handler og margt fleira.
+1. **Hvað er Leikjavél?**
+    - **Leikjavél** er forrit sem er sérhannað til að búa til leiki. Þessi forrit gera lífið léttara fyrir forritara þar sem þau hafa yfirleitt innbyggðan physics calculator, graphics handler og margt fleira.
 2. **GameLoop** er lykkjan sem keyrir allan tímann sem leikurinn er í gangi. Þessi lykkja tjékkar á því hvort að notandinn sé að gera eitthvað og bregst við í samræmi við það.
 3. **Assets** eru tilbúnir hlutir sem þú getur notað í leiknum þínum. Dæmi um assets eru "models" og "scripts".
 4. Seinna
