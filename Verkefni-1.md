@@ -8,7 +8,7 @@
 5. Game object er yfirheiti yfir hluti sem eru notaðir í leikjarheiminum s.s. spilarinn, tré og óvinir. Prefab er undirheiti og er game object sem er tilbúið svo hægt sé að afrita það og nota aftur. T.d. geturu búið til eitt prefab af tréi og notað aftur og aftur.
 6. Tags eru notuð til að merkja objects. Þau eru notuð til að hópa saman objects svo léttara er að stilla þá. Layers eru einnig notuð til að hópa saman hluti en ólíkt tags eru það ekki alltaf hlutir sem eru líkir í útliti/tilgangi, heldur staðsetningu. Dæmi um layers eru Foreground, background og UI
 7. Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity
-       - Scene View: "Scene view" er sá gluggi sem þú notar mest. Í honum getur þú séð borðið sem þú ert að hanna og fært 
+    - Scene View: "Scene view" er sá gluggi sem þú notar mest. Í honum getur þú séð borðið sem þú ert að hanna og fært 
          hluti til og frá.
        * Game View: Í "Game view" getur þú prófað leikinn þinn í vernduðu umhverfi Unity. Á meðan að leikurinn spilast 
          geturu breytt breytum til að fínstilla leikinn.
