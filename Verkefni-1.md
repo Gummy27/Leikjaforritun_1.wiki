@@ -26,3 +26,6 @@
     * **Inspector:** "Inspector" er gluggi sem sýnir allar helstu upplýsingar og stillingar á hlutum. Þar getur þú bætt 
       við svokölluðum "Components" svo að hluturinn hegðar sér á einhverskonar hátt s.s. þyngdarkraftur og árekstur. 
 
+
+# Leikur: Kubbaþon
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/U3IleUlrp_A&feature=youtu.be/0.jpg)](https://www.youtube.com/watch?v=U3IleUlrp_A&feature=youtu.be)
