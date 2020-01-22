@@ -1,1 +1,1 @@
-Welcome to the Leikjaforritun_1 wiki!
+Velkominn á github síðuna mína fyrir Leikjaforritun 1.
