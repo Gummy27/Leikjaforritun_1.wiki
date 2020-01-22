@@ -8,7 +8,10 @@
 3. **Hvað er e. asset? Nefndu algengar tegundir.**
     - **Assets** eru tilbúnir hlutir sem þú getur notað í leiknum þínum. Dæmi um assets eru "models" og "scripts".
 4. **Hvað er e. game object og hvernig tengist það e. components í e. Inspector?**
-    - Seinna
+    - Game object er hlutur sem hefur ákveðinn skilyrði. Objects geta verið tré, karakterar, óvinir og margt fleira. 
+      Upplýsingar um þá s.s. staðsetning, útlit og eiginleikar er hægt að sjá á inspector sem birtist um leið og þú velur 
+      hlutinn. Components eru ákveðnir eiginleikar sem þú getur bætt við, breytt og eytt. Þessir eiginleikar geta verið: 
+      árekstur við aðra hluti, þyngdarafl og margt fleira.
 5. **Hvað er líkt og ólíkt með game object og e. prefab?**
     - **Game object** er yfirheiti yfir hluti sem eru notaðir í leikjarheiminum s.s. spilarinn, tré og óvinir. **Prefab** er undirheiti og er game object sem er tilbúið svo hægt sé að afrita það og nota aftur. T.d. geturu búið til eitt prefab af tréi og notað aftur og aftur.
 6. **Hvað er e. tags og e. layers?**
