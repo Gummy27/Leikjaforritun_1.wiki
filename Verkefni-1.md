@@ -28,4 +28,6 @@
 
 
 ### Leikur - Kubbaþon
-           [![IMAGE ALT TEXT](https://i.ytimg.com/vi/U3IleUlrp_A/hqdefault.jpg?sqp=oaymwEYCMQBEG5IVfKriqkDCwgBFQAAiEIYAXAB&rs=AOn4CLCC2Dn0M0_37ZHYR3-0oq7ErYHIlA)](http://www.youtube.com/watch?v=U3IleUlrp_A&feature=youtu.be "Video Title")
+
+***
+[![IMAGE ALT TEXT](https://i.ytimg.com/vi/U3IleUlrp_A/hqdefault.jpg?sqp=oaymwEYCMQBEG5IVfKriqkDCwgBFQAAiEIYAXAB&rs=AOn4CLCC2Dn0M0_37ZHYR3-0oq7ErYHIlA)](http://www.youtube.com/watch?v=U3IleUlrp_A&feature=youtu.be "Video Title")
