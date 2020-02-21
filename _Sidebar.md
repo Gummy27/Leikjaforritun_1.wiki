@@ -1,4 +1,7 @@
-**Verkefni**
+**Verkefni:**
 * [Verkefni 1](https://github.com/Gummy27/Leikjaforritun_1/wiki/Verkefni-1)
     - [Skrifturnar](https://github.com/Gummy27/Leikjaforritun_1/tree/master/Verkefni_1/Assets/Scripts)
     - [Assets](https://github.com/Gummy27/Leikjaforritun_1/tree/master/Verkefni_1/Assets/)
+* [Verkefni 2](https://github.com/Gummy27/Leikjaforritun_1/wiki/Verkefni-2)
+    - [Skrifturnar](https://github.com/Gummy27/Leikjaforritun_1/tree/master/Verkefni_2/Assets/Scripts)
+    - [Assets](https://github.com/Gummy27/Leikjaforritun_1/tree/master/Verkefni_2/Assets/)
