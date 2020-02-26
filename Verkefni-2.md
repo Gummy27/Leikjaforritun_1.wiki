@@ -1,2 +1,2 @@
 ### Leikur - Kubbario
-[![IMAGE ALT TEXT](https://i9.ytimg.com/vi_webp/fiNdegZmGrE/hqdefault.webp?sqp=CMzWvvIF&rs=AOn4CLCZdKmYG7UsQAc9nRox7nB9E_HOkw)](https://www.youtube.com/watch?v=fiNdegZmGrE "Video Title")
+[![IMAGE ALT TEXT](https://i.ytimg.com/vi/fiNdegZmGrE/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLBMHStbTVRWuF4OqUr7_Sh-KxH-Tg)](https://www.youtube.com/watch?v=fiNdegZmGrE "Video Title")
