@@ -6,3 +6,4 @@
     - [Skrifturnar](https://github.com/Gummy27/Leikjaforritun_1/tree/master/Verkefni_2/Assets/Scripts)
     - [Assets](https://github.com/Gummy27/Leikjaforritun_1/tree/master/Verkefni_2/Assets/)
     - [WebGL Build](https://gummy27.github.io/Leikjaforritun_1/)
+* [Verkefni 3](https://github.com/Gummy27/Leikjaforritun_1/wiki/Verkefni-3)
