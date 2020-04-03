@@ -10,7 +10,7 @@
     - [Assets](https://github.com/Gummy27/Leikjaforritun_1/tree/master/Verkefni_3/Assets/)
     - [WebGL Build](https://gummy27.github.io/Leikjaforritun-1_Verkefni_3/)
     - [Releases](https://github.com/Gummy27/Leikjaforritun-1_Verkefni_3/releases)
-* [Verkefni 3](https://github.com/Gummy27/Leikjaforritun_1/wiki/Verkefni-4)
+* [Verkefni 4](https://github.com/Gummy27/Leikjaforritun_1/wiki/Verkefni-4)
     - [Assets](https://github.com/Gummy27/Leikjaforritun_1/tree/master/Verkefni_4/Assets/)
     - [WebGL Build](https://gummy27.github.io/Leikjaforritun-1_Skilaverkefni_4/)
 
